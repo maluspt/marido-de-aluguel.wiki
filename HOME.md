@@ -2,7 +2,7 @@
 
 Análise e Desenvolvimento de Sistemas  - 2020 | 5°  
 Universidade Presbiteriana Mackenzie  
-Professora Orientador: Fábio Lopes
+Professor Orientador: Fábio Lopes
 
 Integrantes:
 * Ana Carolina Dias da Cunha
